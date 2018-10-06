@@ -1,2 +1,1 @@
-Welcome to the CoffeeMaker wiki!
-![Component Diagram](D:\ACourse\CPT 341 SOFWARE DESIGN & ARCHITECTURE)
+[component diagram](file:///D:/ACourse/CPT%20341%20SOFWARE%20DESIGN%20&%20ARCHITECTURE/component%20diagram.htm)
