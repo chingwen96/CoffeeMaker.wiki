@@ -1,0 +1,1 @@
+![](D:\Java\CoffeeMaker\Component Diagram.jpg)
